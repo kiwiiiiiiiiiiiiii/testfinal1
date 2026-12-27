@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Series 4 – UPESSC Pradhanacharya Full Syllabus Mock Test</title>
+    <meta name="description" content="Test Series 4: 120 high-level full-syllabus MCQs for UPESSC Pradhanacharya (Aided & Minority Intermediate Colleges) Written Exam with negative marking (+1 / -0.25) and skip support.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-bg"></div>
+    <div class="app-bg-orb orb-1"></div>
+    <div class="app-bg-orb orb-2"></div>
+    <div class="app-bg-orb orb-3"></div>
+
+    <!-- ======================== WELCOME SCREEN ======================== -->
+    <section id="screen-welcome" class="screen active">
+        <div class="welcome-card glass-card">
+            <div class="welcome-badge">UPESSC · प्रधानाचार्य लिखित परीक्षा</div>
+            <h1 class="welcome-title">Test Series 4</h1>
+            <p class="welcome-subtitle">सम्पूर्ण पाठ्यक्रम पर आधारित · उच्च स्तरीय (PYQ+) हिन्दी मॉक टेस्ट · 120 प्रश्न</p>
+
+            <div class="marking-scheme-strip">
+                <div class="scheme-item scheme-pos">
+                    <span class="scheme-val">+1.00</span>
+                    <span class="scheme-lbl">सही उत्तर</span>
+                </div>
+                <div class="scheme-divider"></div>
+                <div class="scheme-item scheme-neg">
+                    <span class="scheme-val">−0.25</span>
+                    <span class="scheme-lbl">गलत उत्तर</span>
+                </div>
+                <div class="scheme-divider"></div>
+                <div class="scheme-item scheme-skip">
+                    <span class="scheme-val">0.00</span>
+                    <span class="scheme-lbl">छोड़े गए</span>
+                </div>
+                <div class="scheme-divider"></div>
+                <div class="scheme-item scheme-total">
+                    <span class="scheme-val">120</span>
+                    <span class="scheme-lbl">पूर्णांक</span>
+                </div>
+            </div>
+
+            <div class="sections-overview">
+                <div class="sec-box">
+                    <span class="sec-tag">खण्ड – I</span>
+                    <span class="sec-count">30 प्रश्न</span>
+                    <span class="sec-desc">समसामयिकी · सामान्य अध्ययन · विज्ञान एवं ICT</span>
+                </div>
+                <div class="sec-box">
+                    <span class="sec-tag">खण्ड – II</span>
+                    <span class="sec-count">30 प्रश्न</span>
+                    <span class="sec-desc">सामान्य हिन्दी · General English</span>
+                </div>
+                <div class="sec-box">
+                    <span class="sec-tag">खण्ड – III</span>
+                    <span class="sec-count">60 प्रश्न</span>
+                    <span class="sec-desc">शिक्षा इतिहास · अधिनियम 1921 · प्रशासन · वित्त · योजनाएँ</span>
+                </div>
+            </div>
+
+            <div class="topics-grid">
+                <span class="topic-chip">Unit 1: समसामयिकी</span>
+                <span class="topic-chip">Unit 2: History, Polity, Econ, Geo</span>
+                <span class="topic-chip">Unit 3: Science, Health &amp; ICT</span>
+                <span class="topic-chip">Unit 4: सामान्य हिन्दी</span>
+                <span class="topic-chip">Unit 5: General English</span>
+                <span class="topic-chip">Unit 6: Education History</span>
+                <span class="topic-chip">Unit 7: UP Act 1921 &amp; Bodies</span>
+                <span class="topic-chip">Unit 8: Principal's Role</span>
+                <span class="topic-chip">Unit 9: Academic Admin &amp; PTA 1986</span>
+                <span class="topic-chip">Unit 10: Office, RTI, POSH &amp; Minority</span>
+                <span class="topic-chip">Unit 11: Financial Admin</span>
+                <span class="topic-chip">Unit 12: Schemes &amp; Awards</span>
+            </div>
+
+            <div class="name-input-group">
+                <label for="user-name" class="input-label">अपना पूरा नाम लिखें (Enter Your Full Name)</label>
+                <input type="text" id="user-name" class="input-field" placeholder="उदा. राजेश कुमार शर्मा" autocomplete="name" required>
+                <p id="name-error" class="input-error" aria-live="polite"></p>
+            </div>
+
+            <button id="btn-start" class="btn btn-primary btn-lg" disabled>
+                <span>Test Series 4 प्रारंभ करें</span>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+            <p class="welcome-note">समय सीमा नहीं · कोई भी प्रश्न छोड़ने की सुविधा · शॉर्टकट: A–D / 1–4 चयन · S छोड़ें · ←/→ आगे-पीछे</p>
+        </div>
+    </section>
+
+    <!-- ======================== QUIZ SCREEN ======================== -->
+    <section id="screen-quiz" class="screen">
+        <header class="quiz-header glass-card-slim">
+            <div class="quiz-header-left">
+                <span class="header-series">Test Series 4</span>
+                <span id="quiz-user-name" class="header-name"></span>
+            </div>
+            <div class="quiz-header-center">
+                <span id="quiz-section-label" class="header-section"></span>
+                <span id="quiz-topic-label" class="header-topic"></span>
+            </div>
+            <div class="quiz-header-right">
+                <span id="quiz-progress-text" class="header-progress">1 / 120</span>
+                <span class="header-marking">+1 · −0.25</span>
+            </div>
+        </header>
+
+        <div class="progress-bar-track">
+            <div id="progress-bar-fill" class="progress-bar-fill" style="width: 1%"></div>
+        </div>
+
+        <div class="quiz-live-stats">
+            <span class="live-pill live-answered">उत्तरित: <strong id="live-answered-count">0</strong></span>
+            <span class="live-pill live-skipped">छोड़े गए: <strong id="live-skipped-count">0</strong></span>
+            <span class="live-pill live-remaining">शेष: <strong id="live-left-count">120</strong></span>
+            <button type="button" id="btn-toggle-palette" class="btn-palette-toggle">प्रश्न सूची ▾</button>
+            <button type="button" id="btn-header-submit" class="btn-quick-submit">टेस्ट सबमिट करें</button>
+        </div>
+
+        <div id="palette-panel" class="palette-panel glass-card-slim">
+            <div class="palette-legend">
+                <span class="legend-item"><i class="legend-dot is-answered"></i> उत्तरित</span>
+                <span class="legend-item"><i class="legend-dot is-skipped"></i> छोड़ा गया</span>
+                <span class="legend-item"><i class="legend-dot is-current"></i> वर्तमान</span>
+                <span class="legend-item"><i class="legend-dot is-unvisited"></i> अनुत्तरित</span>
+            </div>
+            <div id="question-dots" class="question-palette-grid"></div>
+        </div>
+
+        <div class="quiz-body">
+            <div class="question-card glass-card" id="question-card">
+                <div class="question-card-top">
+                    <div class="question-number-badge" id="question-number-badge">Q1</div>
+                    <span class="question-meta-badge" id="question-unit-badge">Unit 1</span>
+                    <span class="question-marks-chip">+1 / −0.25</span>
+                </div>
+                <p class="question-text" id="question-text"></p>
+                <div class="options-list" id="options-list">
+                    <!-- Options rendered by JS -->
+                </div>
+                <div class="question-card-actions">
+                    <button type="button" id="btn-clear" class="btn btn-ghost" disabled>उत्तर हटाएँ</button>
+                    <span id="question-status-note" class="question-status-note"></span>
+                </div>
+            </div>
+
+            <div class="quiz-nav">
+                <button type="button" id="btn-prev" class="btn btn-outline" disabled>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+                    <span>पिछला</span>
+                </button>
+
+                <button type="button" id="btn-skip" class="btn btn-skip">
+                    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 4 15 12 5 20 5 4"/><line x1="19" y1="5" x2="19" y2="19"/></svg>
+                    <span>प्रश्न छोड़ें (Skip)</span>
+                </button>
+
+                <div class="quiz-nav-right">
+                    <button type="button" id="btn-next" class="btn btn-primary">
+                        <span>अगला</span>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </button>
+                    <button type="button" id="btn-submit" class="btn btn-submit" style="display:none">
+                        <span>टेस्ट सबमिट करें</span>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== RESULTS SCREEN ======================== -->
+    <section id="screen-results" class="screen">
+        <div class="results-header glass-card">
+            <div class="welcome-badge">Test Series 4 · अंतिम परिणाम</div>
+            <h2 class="results-title">परीक्षा स्कोरकार्ड</h2>
+            <p class="results-user" id="results-user-name"></p>
+            <div class="score-ring-container">
+                <svg class="score-ring" viewBox="0 0 160 160">
+                    <defs>
+                        <linearGradient id="scoreGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#f7da7c" />
+                            <stop offset="55%" stop-color="#d4af37" />
+                            <stop offset="100%" stop-color="#a81d2c" />
+                        </linearGradient>
+                    </defs>
+                    <circle class="score-ring-bg" cx="80" cy="80" r="70" />
+                    <circle class="score-ring-fill" id="score-ring-fill" cx="80" cy="80" r="70" />
+                </svg>
+                <div class="score-ring-text">
+                    <span class="score-number" id="score-number">0</span>
+                    <span class="score-total" id="score-total-label">/ 120</span>
+                </div>
+            </div>
+            <p class="score-percent" id="score-percent">0%</p>
+            <div class="score-formula" id="score-formula">सही (+1) − गलत (−0.25)</div>
+            <div class="score-grade" id="score-grade"></div>
+        </div>
+
+        <div class="results-summary-bar glass-card-slim" id="results-summary-bar">
+            <div class="summary-stat correct-stat">
+                <span class="stat-icon">✓</span>
+                <span class="stat-value" id="stat-correct">0</span>
+                <span class="stat-label">सही उत्तर</span>
+                <span class="stat-marks positive-marks" id="stat-pos-marks">+0.00</span>
+            </div>
+            <div class="summary-stat incorrect-stat">
+                <span class="stat-icon">✗</span>
+                <span class="stat-value" id="stat-incorrect">0</span>
+                <span class="stat-label">गलत उत्तर</span>
+                <span class="stat-marks negative-marks" id="stat-neg-marks">−0.00</span>
+            </div>
+            <div class="summary-stat skipped-stat">
+                <span class="stat-icon">⏭</span>
+                <span class="stat-value" id="stat-skipped">0</span>
+                <span class="stat-label">छोड़े गए</span>
+                <span class="stat-marks zero-marks">0.00</span>
+            </div>
+            <div class="summary-stat net-stat">
+                <span class="stat-icon">★</span>
+                <span class="stat-value" id="stat-net-score">0.00</span>
+                <span class="stat-label">कुल प्राप्तांक</span>
+                <span class="stat-marks gold-marks" id="stat-max-marks">120 में से</span>
+            </div>
+        </div>
+
+        <div class="section-breakdown-card glass-card-slim" id="section-breakdown">
+            <!-- Rendered by JS -->
+        </div>
+
+        <div class="results-controls-wrap">
+            <div class="results-filter-bar" id="status-filter-bar">
+                <button type="button" class="filter-btn active" data-filter="all" id="filter-all-btn">सभी (120)</button>
+                <button type="button" class="filter-btn" data-filter="correct" id="filter-correct-btn">✓ सही</button>
+                <button type="button" class="filter-btn" data-filter="incorrect" id="filter-incorrect-btn">✗ गलत</button>
+                <button type="button" class="filter-btn" data-filter="skipped" id="filter-skipped-btn">⏭ छोड़े गए</button>
+            </div>
+            <div class="section-filter-bar" id="section-filter-bar">
+                <button type="button" class="sec-filter-btn active" data-section="all">सभी खण्ड</button>
+                <button type="button" class="sec-filter-btn" data-section="I">खण्ड – I (30)</button>
+                <button type="button" class="sec-filter-btn" data-section="II">खण्ड – II (30)</button>
+                <button type="button" class="sec-filter-btn" data-section="III">खण्ड – III (60)</button>
+            </div>
+        </div>
+
+        <div class="answer-key-heading">
+            <h3>सम्पूर्ण उत्तर कुंजी एवं विस्तृत व्याख्या</h3>
+            <span id="visible-results-count" class="visible-count">120 प्रश्न प्रदर्शित</span>
+        </div>
+
+        <div class="results-list" id="results-list">
+            <!-- Rendered by JS -->
+        </div>
+
+        <div class="results-footer">
+            <button type="button" id="btn-print" class="btn btn-outline btn-lg">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+                <span>प्रिंट / PDF सेव करें</span>
+            </button>
+            <button type="button" id="btn-retake" class="btn btn-primary btn-lg">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg>
+                <span>पुनः टेस्ट दें</span>
+            </button>
+        </div>
+    </section>
+
+    <!-- Confirm Modal -->
+    <div id="modal-submit" class="modal-overlay">
+        <div class="modal glass-card">
+            <h3>टेस्ट सबमिट करें?</h3>
+            <p id="modal-message">क्या आप टेस्ट सबमिट कर अपना अंतिम स्कोरकार्ड देखना चाहते हैं?</p>
+            <div class="modal-stats-grid" id="modal-stats-grid">
+                <div class="modal-stat"><strong id="modal-answered">0</strong><span>उत्तरित</span></div>
+                <div class="modal-stat"><strong id="modal-skipped">0</strong><span>छोड़े गए</span></div>
+                <div class="modal-stat"><strong id="modal-unanswered">0</strong><span>अनुत्तरित</span></div>
+            </div>
+            <p class="modal-note">छोड़े गए एवं अनुत्तरित प्रश्नों पर <strong>0 अंक</strong> तथा गलत उत्तर पर <strong>−0.25 अंक</strong> कटेंगे।</p>
+            <div class="modal-actions">
+                <button type="button" id="modal-cancel" class="btn btn-outline">पुनः समीक्षा करें</button>
+                <button type="button" id="modal-confirm" class="btn btn-submit">पुष्टि कर सबमिट करें</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="questions.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
